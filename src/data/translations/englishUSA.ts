@@ -1,9 +1,17 @@
+import {linesEn} from "./lines/en";
+
 export const englishUSA = {
     navbar: {
         home: 'Home',
         about: 'About us',
         products: 'Products',
         contact: 'Contact',
+    },
+    a11y: {
+        skipToContent: "Skip to content",
+        openMenu: "Open menu",
+        /** {lang} is the current language code */
+        changeLanguage: "Language: {lang}. Change language",
     },
     header: {
         natural: 'Natural Cosmetics',
@@ -23,6 +31,8 @@ export const englishUSA = {
         sensory: "A SENSORY EXPERIENCE OF BEAUTY AND WELL BEING",
         radiant: `RADIANT LINE WAS DEVELOPED WITH AN EXCLUSIVE THERMAL ALIGNMENT FORMULA WITH NATURAL INGREDIENTS AND HIGH-PERFORMANCE RESULTS. ACTS AS A HAIR REGENERATOR, SMOOTHING VOLUME, SEALING THE CUTICLES AND ACTIVATING SHINE DUE TO VITAMINS, OILS AND AMAZON FRUITS BUTTER`,
         learn: "Learn More",
+        cardShampoo: "pH 4.5–6",
+        cardAbsolute: "ANTI-FRIZZ\nAMINOPLASTIA",
         ctaLine: "Hello! I am interested in learning more about the RADIANT line.",
         ctaShampoo: "Hello! I am interested in the SHAMPOO product, from the Radiant line.",
         ctaAbsoulte: "Hello! I am interested in the ABSOLUTE SMOOTH product, from the Radiant line.",
@@ -31,7 +41,7 @@ export const englishUSA = {
     sublimeBanner: {
         sublime: "SUBLIME LINE WAS CAREFULLY DEVELOPED WITH A POWERFUL BLEND OF AMINOACIDS, ACTING TO REPLACE THE LIPID LAYER OF THE HAIR WITHOUT HARMFUL THE THREADS, AS ITS FORMULA IS ENRICHED WITH ARGININE, CREATINE, SERINE, CYSTEINE, COLLAGEN, HYALURONIC ACID, PANTHENOL, SHEA BUTTER, ALSO ALLIED TO A POWERFUL BLEND OF VEGETABLE PROTEINS",
         learn: "Learn More",
-        ctaMiracle: "Hello! I am interested in the MIRACLE MIST product, from the Sublime line.",
+        cardAminoplastia: "ANTI-FRIZZ FOR BLONDE HAIR\nAMINOPLASTIA",
         ctaLine: "Hello! I am interested in learning more about the SUBLIME line.",
         ctaAminoplastia: "Hello! I am interested in the AMINOPLASTIA product, from the Sublime line.",
         ctaBtxOrganic: "Hello! I am interested in the BTX ORGANIC product, from the Sublime line."
@@ -98,5 +108,6 @@ export const englishUSA = {
     products:{
         findOut: "FIND OUT"
     },
+    lines: linesEn,
     telephone: "+5518998063761",
 }

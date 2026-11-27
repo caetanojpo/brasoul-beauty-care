@@ -15,13 +15,13 @@ export const SublimeLineBanner = () => {
   const { sublimeBanner, telephone } = copywriting[language as keyof typeof copywriting] || copywriting["en"];
   const [isMobile] = useMediaQuery("(max-width: 800px)");
   return (
-    <Container id="inicio">
+    <Container>
       {isMobile ? (
         <Box w="100%" display="flex" alignItems="center" flexDir="column">
           <Image
             style={{ display: "flex" }}
             src={FourthBannerMobile}
-            alt="First Banner"
+            alt="Produtos da linha Sublime da Brasoul"
             quality={100}
           />
           <Flex
@@ -32,6 +32,7 @@ export const SublimeLineBanner = () => {
             mb="20px"
           >
             <Text
+              as="h2"
               className="sublimeLineText"
               fontFamily="Photograph"
               fontSize={["25px", "4em"]}
@@ -89,7 +90,7 @@ export const SublimeLineBanner = () => {
           <Image
             style={{ display: "flex" }}
             src={FourthBanner}
-            alt="First Banner"
+            alt="Produtos da linha Sublime da Brasoul"
             quality={100}
           />
           <Box
@@ -101,7 +102,8 @@ export const SublimeLineBanner = () => {
           >
             <Flex flexDir="column" alignItems="flex-end" mr="auto">
               <Text
-                className="sublimeLineText "
+                as="h2"
+              className="sublimeLineText "
                 fontFamily="Photograph"
                 fontSize={{ base: "20px", md: "3.5em", xl: "5em" }}
                 letterSpacing={[3, 5]}

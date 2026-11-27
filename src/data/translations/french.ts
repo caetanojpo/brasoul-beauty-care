@@ -1,9 +1,17 @@
+import {linesFr} from "./lines/fr";
+
 export const french = {
     navbar: {
         home: 'Accueil',
         about: 'À propos',
         products: 'Produits',
         contact: 'Contact',
+    },
+    a11y: {
+        skipToContent: "Aller au contenu",
+        openMenu: "Ouvrir le menu",
+        /** {lang} is the current language code */
+        changeLanguage: "Langue : {lang}. Changer de langue",
     },
     header: {
         natural: 'Cosmétiques naturels',
@@ -23,6 +31,8 @@ export const french = {
         sensory: "UNE EXPÉRIENCE SENSORIELLE DE BEAUTÉ ET DE BIEN-ÊTRE",
         radiant: "LA GAMME RADIANT A ÉTÉ DÉVELOPPÉE AVEC UNE FORMULE D'ALIGNEMENT THERMIQUE EXCLUSIVE À BASE D'INGRÉDIENTS NATURELS ET OFFRANT DES RÉSULTATS HAUTE PERFORMANCE. ELLE AGIT COMME UN RÉGÉNÉRATEUR CAPILLAIRE, RÉDUIT LE VOLUME, SCELLE LES CUTICULES ET ACTIVE LA BRILLANCE GRÂCE À DES VITAMINES, DES HUILES ET DES BEURRES DE FRUITS D'AMAZONIE.",
         learn: "En savoir plus",
+        cardShampoo: "pH 4,5–6",
+        cardAbsolute: "ANTI-FRISOTTIS\nAMINOPLASTIA",
         ctaLine: "Bonjour! Je suis intéressé(e) d'en savoir plus sur la gamme RADIANT.",
         ctaShampoo: "Bonjour! Je suis intéressé(e) par le produit SHAMPOO, de la gamme Radiant.",
         ctaAbsoulte: "Bonjour! Je suis intéressé(e) par le produit ABSOLUTE SMOOTH, de la gamme Radiant.",
@@ -31,7 +41,7 @@ export const french = {
     sublimeBanner: {
         sublime: "LA GAMME SUBLIME A ÉTÉ SOIGNEUSEMENT FORMULÉE AVEC UN MÉLANGE PUISSANT D'ACIDES AMINÉS, AGISSANT POUR REMPLACER LA COUCHE LIPIDIQUE DU CHEVEU SANS AGRESSER LA FIBRE. SA FORMULE EST ENRICHIE EN ARGININE, CRÉATINE, SÉRINE, CYSTÉINE, COLLAGÈNE, ACIDE HYALURONIQUE, PANTHÉNOL, BEURRE DE KARITÉ, ASSOCIÉS À UN MÉLANGE PUISSANT DE PROTÉINES VÉGÉTALES.",
         learn: "En savoir plus",
-        ctaMiracle: "Bonjour! Je suis intéressé(e) par le produit MIRACLE MIST, de la gamme Sublime.",
+        cardAminoplastia: "ANTI-FRISOTTIS POUR CHEVEUX BLONDS\nAMINOPLASTIA",
         ctaLine: "Bonjour! Je suis intéressé(e) d'en savoir plus sur la gamme SUBLIME.",
         ctaAminoplastia: "Bonjour! Je suis intéressé(e) par le produit AMINOPLASTIA, de la gamme Sublime.",
         ctaBtxOrganic: "Bonjour! Je suis intéressé(e) par le produit BTX ORGANIC, de la gamme Sublime."
@@ -98,5 +108,6 @@ export const french = {
     products:{
         findOut: "DÉCOUVRIR"
     },
+    lines: linesFr,
     telephone: "352661210358",
 }

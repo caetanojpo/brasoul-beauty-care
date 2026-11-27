@@ -15,18 +15,19 @@ export const DailyGlowBanner = () => {
   const { dailyGlow, telephone } = copywriting[language as keyof typeof copywriting] || copywriting["en"];
   const [isMobile] = useMediaQuery("(max-width: 800px)");
   return (
-    <Container id="inicio">
+    <Container>
       {isMobile ? (
         <Box w="100%" display="flex" alignItems="center" flexDir="column">
           <Image
             style={{ display: "flex" }}
             src={SixthhBannerMobile}
-            alt="First Banner"
+            alt="Produtos da linha Daily Glow da Brasoul"
             quality={100}
           />
           <Flex flexDir="column" alignItems="center" mt="10px" mb="20px">
             <Text
               color={"black"}
+              as="h2"
               className="fadeText"
               fontFamily="Photograph"
               fontSize={["25px", "4em"]}
@@ -73,7 +74,7 @@ export const DailyGlowBanner = () => {
           >
             <Button
               w="200px"
-              className="newButton newButton-btxdaily"
+              className="newButton"
               position="relative"
               top="-15px"
               left="160px"
@@ -98,7 +99,7 @@ export const DailyGlowBanner = () => {
           <Image
             style={{ display: "flex" }}
             src={SixthhBanner}
-            alt="First Banner"
+            alt="Produtos da linha Daily Glow da Brasoul"
             quality={100}
           />
           <Box
@@ -110,11 +111,12 @@ export const DailyGlowBanner = () => {
           >
             <Flex flexDir="column" alignItems="flex-start">
               <Text
+                as="h2"
                 className="fadeText"
-                display={{ base: "flex", md: "none", xl: "flex" }}
+                display="flex"
                 color={"black"}
                 fontFamily="Photograph"
-                fontSize={{ base: "15px", md: "3.5em", xl: "5em" }}
+                fontSize={{ base: "15px", md: "2.6em", xl: "5em" }}
                 letterSpacing={{ base: 3, xl: 5 }}
                 transform={"rotate(-5deg)"}
                 paddingX={"30px"}
@@ -133,7 +135,7 @@ export const DailyGlowBanner = () => {
             </Flex>
             <Text
               textTransform={"uppercase"}
-              fontSize={{ base: "10px", md: "1.1rem", xl: "1.3rem" }}
+              fontSize={{ base: "10px", md: "1rem", xl: "1.3rem" }}
               maxW={{ base: "140px", md: "380px", xl: "520px" }}
               color="#a9abae"
               mb={{ base: "20px", md: "8px", xl: "20px" }}
@@ -142,7 +144,7 @@ export const DailyGlowBanner = () => {
             </Text>
             <Text
               textTransform={"uppercase"}
-              fontSize={{ base: "10px", md: "1.1rem", xl: "1.3rem" }}
+              fontSize={{ base: "10px", md: "1rem", xl: "1.3rem" }}
               maxW={{ base: "140px", md: "380px", xl: "520px" }}
               color="#a9abae"
             >
@@ -158,7 +160,7 @@ export const DailyGlowBanner = () => {
               target="_blank"
               justify="start"
             >
-              <Button w="200px" className="newButton newButton-btxdaily">
+              <Button w="200px" className="newButton">
                 {" "}
                 <Text
                   position="relative"

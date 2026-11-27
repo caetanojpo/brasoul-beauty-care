@@ -17,7 +17,7 @@ export const Header = () => {
         <Image
           style={{ display: "flex" }}
           src={FirstBanner}
-          alt="First Banner"
+          alt="Tônico capilar Grow Tonic, da linha Cure da Brasoul, entre folhas verdes"
           quality={100}
         />
         <Box

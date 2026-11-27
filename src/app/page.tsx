@@ -8,24 +8,31 @@ import Pillars from "@/features/pillars";
 import { SoulBrazilSection } from "@/features/soulBrazil";
 import { RadiantLine } from "@/features/radiantLine";
 import { SublimeLine } from "@/features/sublimeLine";
-import { BTXRepair } from "@/features/btxRepair";
+import { RegenerLine, RenewLine, CureLine, BoosterLine } from "@/features/productLines";
 import { DailyGlow } from "@/features/dailyGlow";
 import LanguageModal from "@/components/modal/LanguageModal";
+import SkipLink from "@/components/SkipLink";
 
 export default function Home() {
   return (
     <>
+      <SkipLink />
       <LanguageModal />
       <Navbar />
+      <main id="conteudo">
       <Header />
       <SoulBrazilSection />
       <RadiantLine />
       <SublimeLine />
-      <BTXRepair />
+      <RegenerLine />
+      <RenewLine />
+      <CureLine />
+      <BoosterLine />
       <DailyGlow />
       <Pillars />
       <About />
       <Contact />
+      </main>
       <PreFooter />
       <Footer />
     </>

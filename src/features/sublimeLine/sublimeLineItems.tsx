@@ -1,5 +1,4 @@
 "use client";
-import SublimeMiraclemist from "/src/assets/images/products/sublime-miraclemist.png";
 import SublimeAminoplastia from "/src/assets/images/products/sublime-aminoplastia.png";
 import SublimeBtxOrganic from "/src/assets/images/products/sublime-btxorganic.png";
 import {ContainerItems} from "@/components/ContainerItems";
@@ -21,17 +20,9 @@ export const SublimeLineProducts = () => {
   }
   const Products: IitemInfo[] = [
     {
-      Title: "MIRACLE MIST",
-      Src: SublimeMiraclemist,
-      Description: "AMINOTECH SEALING",
-      Heigth: isMobile ? "130px" : "220px",
-      WpLink:
-        `https://api.whatsapp.com/send?phone=${telephone}&text=${sublimeBanner.ctaMiracle}`,
-    },
-    {
       Title: "AMINOPLASTIA",
       Src: SublimeAminoplastia,
-      Description: "Bio Complex Alignment ",
+      Description: sublimeBanner.cardAminoplastia,
       WpLink:
         `https://api.whatsapp.com/send?phone=${telephone}&text=${sublimeBanner.ctaAminoplastia}`,
     },

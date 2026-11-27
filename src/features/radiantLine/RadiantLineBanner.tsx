@@ -20,7 +20,7 @@ export const RadiantLineBanner = () => {
           <Image
             style={{ display: "flex" }}
             src={thirdBanner}
-            alt="First Banner"
+            alt="Produtos da linha Radiant da Brasoul"
             quality={100}
           />
           <Flex
@@ -31,7 +31,7 @@ export const RadiantLineBanner = () => {
             mb="20px"
           >
             <Heading
-              as={"h1"}
+              as={"h2"}
               className="fadeText"
               fontFamily="Photograph"
               fontSize={["25px", "4em"]}
@@ -92,7 +92,7 @@ export const RadiantLineBanner = () => {
           <Image
             style={{ display: "flex" }}
             src={thirdBanner}
-            alt="First Banner"
+            alt="Produtos da linha Radiant da Brasoul"
             quality={100}
           />
           <Box
@@ -104,19 +104,21 @@ export const RadiantLineBanner = () => {
             right={10}
           >
             <Flex flexDir="column" alignItems="flex-end" mr="auto">
-              <Heading
-                as={"h1"}
+              <Text
+                  display="flex"
+                  color={"black"}
+                as="h2"
                 className="fadeText"
                 fontFamily="Photograph"
-                fontSize={{ base: "15px", md: "3.5em", xl: "5em" }}
+                fontSize={{ base: "15px", md: "2.6em", xl: "5em" }}
                 letterSpacing={{ base: 3, xl: 5 }}
                 transform={"rotate(-5deg)"}
                 paddingX={"30px"}
               >
                 Radiant
-              </Heading>
+              </Text>
               <Text
-                mt="-30px"
+                mt={{ md: "-26px", xl: "-38px" }}
                 mr="15px"
                 textTransform={"uppercase"}
                 fontSize={{ base: "10px", md: "1.6em", xl: "2.3em" }}

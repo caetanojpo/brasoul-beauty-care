@@ -1,9 +1,17 @@
+import {linesEs} from "./lines/es";
+
 export const spanish = {
     navbar: {
         home: 'Inicio',
         about: 'Sobre',
         products: 'Productos',
         contact: 'ConctaLineto',
+    },
+    a11y: {
+        skipToContent: "Saltar al contenido",
+        openMenu: "Abrir menú",
+        /** {lang} is the current language code */
+        changeLanguage: "Idioma: {lang}. Cambiar idioma",
     },
     header: {
         natural: 'Cosméticos Naturales',
@@ -23,6 +31,8 @@ export const spanish = {
         sensory: "UNA EXPERIENCIA SENSORIAL DE BELLEZA Y BIENESTAR",
         radiant: `LA LÍNEA RADIANT FUE DESARROLLADA CON UNA EXCLUSIVA FÓRMULA DE ALINEACIÓN TÉRMICA CON INGREDIENTES NATURALES Y RESULTADOS DE ALTO RENDIMIENTO. ACTÚA COMO UN REGENERADOR CAPILAR, SUAVIZANDO EL VOLUMEN, SELLANDO LAS CUTÍCULAS Y ACTIVANDO EL BRILLO GRACIAS A LAS VITAMINAS, LOS ACEITES Y LA MANTECA DE FRUTOS AMAZÓNICOS`,
         learn: "Sepa Más",
+        cardShampoo: "pH 4,5–6",
+        cardAbsolute: "ANTIFRIZZ\nAMINOPLASTIA",
         ctaLine: "¡Hola! Estoy interesado/a en saber más sobre la línea RADIANT.",
         ctaShampoo: "¡Hola! Estoy interesado/a en el producto SHAMPOO, de la línea Radiant.",
         ctaAbsoulte: "¡Hola! Estoy interesado/a en el producto ABSOLUTE SMOOTH, de la línea Radiant.",
@@ -31,7 +41,7 @@ export const spanish = {
     sublimeBanner: {
         sublime: "LA LÍNEA SUBLIME FUE CUIDADOSAMENTE DESARROLLADA CON UNA PODEROSA MEZCLA DE AMINOÁCIDOS, ACTUANDO EN LA REPOSICIÓN DE LA CAPA LIPÍDICA DEL CABELLO SIN DAÑAR LAS HEBRAS, YA QUE SU FÓRMULA ESTÁ ENRIQUECIDA CON ARGININA, CREATINA, SERINA, CISTEÍNA, COLÁGENO, ÁCIDO HIALURÓNICO, PANTENOL Y MANTECA DE KARITÉ, ADEMÁS DE UNA PODEROSA MEZCLA DE PROTEÍNAS VEGETALES",
         learn: "Sepa Más",
-        ctaMiracle: "Hola! Estoy interesado/a en el producto MIRACLE MIST, de la línea Sublime.",
+        cardAminoplastia: "ANTIFRIZZ PARA CABELLO RUBIO\nAMINOPLASTIA",
         ctaLine: "¡Hola! Estoy interesado/a en saber más sobre la línea SUBLIME.",
         ctaAminoplastia: "¡Hola! Estoy interesado/a en el producto AMINOPLASTIA, de la línea Sublime.",
         ctaBtxOrganic: "¡Hola! Estoy interesado/a en el producto BTX ORGANIC, de la línea Sublime."
@@ -98,5 +108,6 @@ export const spanish = {
     products:{
         findOut: "CONOZCA"
     },
+    lines: linesEs,
     telephone: "5518998063761",
 }

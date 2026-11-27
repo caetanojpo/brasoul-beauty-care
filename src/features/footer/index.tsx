@@ -130,7 +130,7 @@ ${footer.footerForms}
                     >
                         {footer.news}
                     </Text>
-                    <GradientText as="h3" title="BRASOUL"/>
+                    <GradientText as="p" title="BRASOUL"/>
                     <Text textTransform="uppercase" fontSize={"1.2rem"} color={"light"}>
                         {footer.receive}
                     </Text>
@@ -232,7 +232,7 @@ ${footer.footerForms}
                                     style={{position: "absolute", left: `-25px`}}
                                     src={item.icon}
                                     width={15}
-                                    alt={`Icone de ${item.description}`}
+                                    alt=""
                                 />
                                 {isPhoneList ? (
                                     <Flex alignItems="center" wrap="wrap" gap="10px">
@@ -240,7 +240,7 @@ ${footer.footerForms}
                                             const flag = getFlagForNumber(phone);
                                             return (
                                                 <Flex key={i} alignItems="center" gap="4px">
-                                                    {flag && <ReactCountryFlag countryCode={flag} svg />}
+                                                    {flag && <ReactCountryFlag countryCode={flag} svg alt="" aria-hidden="true" />}
                                                     <Text>{phone}</Text>
                                                 </Flex>
                                             );

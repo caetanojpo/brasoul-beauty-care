@@ -86,7 +86,7 @@ export default function Pillars() {
                     <Image
                       width={pillar.width}
                       src={pillar.icon}
-                      alt={pillar.description}
+                      alt=""
                     />
                   </Flex>
                   <Text

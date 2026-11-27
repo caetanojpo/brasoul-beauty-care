@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import {
+    Box,
     Drawer,
     DrawerBody,
     DrawerContent,
@@ -32,7 +33,7 @@ type TNavLinks = {
 export const Navbar = () => {
     const {isOpen, onOpen, onClose} = useDisclosure();
     const {language, setLanguage} = useLanguage();
-    const { navbar } = copywriting[language as keyof typeof copywriting] || copywriting["en"];
+    const { navbar, a11y } = copywriting[language as keyof typeof copywriting] || copywriting["en"];
 
 
     const navLinks: TNavLinks[] = [
@@ -71,7 +72,7 @@ export const Navbar = () => {
                         />
                     </Flex>
                     <Flex display={{base: 'none', lg: 'flex'}}>
-                        <GradientText as={"h1"} title="BRASOUL"/>
+                        <GradientText as={"p"} title="BRASOUL"/>
 
                     </Flex>
                 </Flex>
@@ -116,11 +117,17 @@ export const Navbar = () => {
                     justifyContent={"flex-end"}
                     _hover={{textColor: "textHighlight"}}
                 >
-                    <Icon
+                    <Box
+                        as="button"
+                        type="button"
+                        display="flex"
                         cursor={"pointer"}
-                        icon={isOpen ? "tabler:x" : "ion:menu"}
+                        aria-label={a11y.openMenu}
+                        aria-expanded={isOpen}
                         onClick={onOpen}
-                    />
+                    >
+                        <Icon icon={isOpen ? "tabler:x" : "ion:menu"} aria-hidden="true"/>
+                    </Box>
                 </Flex>
             </Flex>
             <Drawer placement={`left`} onClose={onClose} isOpen={isOpen}>
@@ -129,7 +136,7 @@ export const Navbar = () => {
                     <DrawerHeader borderBottomWidth="1px">
                         {" "}
                         <Flex display={{base: "flex"}} w="100%" justify={"center"}>
-                            <GradientText as={"h1"} title="BRASOUL"/>
+                            <GradientText as={"p"} title="BRASOUL"/>
                         </Flex>
                     </DrawerHeader>
                     <DrawerBody>

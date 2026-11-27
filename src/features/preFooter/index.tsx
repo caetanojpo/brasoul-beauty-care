@@ -22,7 +22,7 @@ export default function PreFooter() {
       paddingX={{ base: "1rem", lg: 0 }}
       textAlign={{ base: "center" }}
     >
-      <GradientText as="h1" title="BRASOUL" />
+      <GradientText as="p" title="BRASOUL" />
       <Text fontSize={"1.8rem"}>
         <Highlight
           query={["BRASIL", "NATUREZA", "BEM-ESTAR", "VOCÊ", "BRAZIL", "NATURE", "WELL-BEING", "YOU", "NATURALEZA", "USTED", "BIENESTAR", "البرازيل", "طبيعة", "الرفاهية", "أنت"]}
@@ -35,7 +35,7 @@ export default function PreFooter() {
         <Image
           width={80}
           src={fingerPrint}
-          alt="Imagem do mapa do Brasil, na cor dourada. O mapa é marcado por uma digital de dedo"
+          alt=""
         />
       </Flex>
     </Flex>

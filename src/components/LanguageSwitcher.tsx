@@ -1,9 +1,11 @@
 import React from "react";
 import {Box, Flex} from "@chakra-ui/react";
 import {useLanguage} from "@/common/provider/language/languageProvider";
+import {copywriting} from "@/data/copywriting";
 
 const LanguageSwitcher: React.FC = () => {
     const { language, setLanguage } = useLanguage();
+    const { a11y } = copywriting[language as keyof typeof copywriting] || copywriting["en"];
 
     const languages = ["br", "en", "es", "ar", "fr"];
     const currentIndex = languages.indexOf(language);
@@ -30,10 +32,12 @@ const LanguageSwitcher: React.FC = () => {
             boxShadow="md"
             bg="#B38E46"
             marginRight="8px"
-            aria-label="Language switcher"
+            type="button"
+            aria-label={a11y.changeLanguage.split("{lang}").join(language.toUpperCase())}
         >
             {/* Labels de fundo */}
             <Flex
+                aria-hidden="true"
                 direction={{ base: "column", xl: "row" }}
                 position="absolute"
                 inset="0"

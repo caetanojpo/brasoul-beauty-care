@@ -123,8 +123,10 @@ ${formData.textarea}
                   variant="unstyled"
                   border="2px solid"
                   name="name"
+                  autoComplete="name"
                   className="border"
                   placeholder={contact.name}
+                  aria-label={contact.name}
                   w="100%"
                   minWidth={"200px"}
                   bg="white"
@@ -132,12 +134,14 @@ ${formData.textarea}
                   onChange={handleInputChange}
                 />
                 <Input
-                  type="text"
+                  type="tel"
                   variant="unstyled"
                   border="2px solid"
                   name="phone"
+                  autoComplete="tel"
                   className="border"
                   placeholder={contact.phone}
+                  aria-label={contact.phone}
                   w="100%"
                   minWidth={"200px"}
                   bg="white"
@@ -150,8 +154,10 @@ ${formData.textarea}
                 variant="unstyled"
                 border="2px solid"
                 name="email"
+                autoComplete="email"
                 className="border"
                 placeholder={contact.email}
+                  aria-label={contact.email}
                 w="100%"
                 minWidth={"200px"}
                 bg="white"
@@ -163,6 +169,7 @@ ${formData.textarea}
                 border="2px solid"
                 className="border"
                 placeholder={contact.message}
+                  aria-label={contact.message}
                 w="100%"
                 minH="150px"
                 bg="white"

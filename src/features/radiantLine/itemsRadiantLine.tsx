@@ -20,13 +20,13 @@ export const RadiantLineProducts = () => {
     {
       Title: "SHAMPOO",
       Src: ShampooRadiant,
-      Description: "DEEP CLEANSING",
+      Description: radiantBanner.cardShampoo,
       WpLink:`https://api.whatsapp.com/send?phone=${telephone}&text=${radiantBanner.ctaShampoo}`
     },
     {
       Title: "ABSOLUTE SMOOTH",
       Src: SmoothRadiant,
-      Description: "ANTIFRIZZ",
+      Description: radiantBanner.cardAbsolute,
       WpLink:`https://api.whatsapp.com/send?phone=${telephone}&text=${radiantBanner.ctaAbsoulte}`
     },
     {

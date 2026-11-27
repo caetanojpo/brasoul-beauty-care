@@ -40,13 +40,13 @@ export const SoulBrazilSection = () => {
     ];
     const [isMobile] = useMediaQuery("(max-width: 800px)");
     return (
-        <Container id="inicio" flexDir="column">
+        <Container flexDir="column">
             <Box w="100%" display="flex" alignItems="center" flexDirection={{base: 'column', xl: 'row'}}>
                 <Flex w={{base: '100%', lg: '40%'}} h='100%' display={{base: 'none', xl: 'flex'}}>
                     <Image
                         style={{display: "flex", height: "100%", width: "100%"}}
                         src={SecondBanner}
-                        alt="Second Banner"
+                        alt="Ingredientes naturais: babosa, alecrim, tomilho, amêndoas e coco"
                         quality={100}
                     />
                 </Flex>
@@ -63,7 +63,7 @@ export const SoulBrazilSection = () => {
                             <Flex flexDir="column" mt={"35px"}>
                                 <Heading
                                     textTransform={"uppercase"}
-                                    as={"h1"}
+                                    as={"h2"}
                                     fontStyle={"bold"}
                                     className="fadeText"
                                     fontSize={["15px", "2em"]}
@@ -84,7 +84,7 @@ export const SoulBrazilSection = () => {
                             <Image
                                 style={{display: "flex", height: "100%", width: "8vw"}}
                                 src={FingerPrint}
-                                alt="Finger Print Negative"
+                                alt=""
                                 quality={100}
                             />
                         </Flex>
@@ -127,7 +127,7 @@ export const SoulBrazilSection = () => {
                                             marginBottom: "20px",
                                         }}
                                         src={item.Src}
-                                        alt="First Banner"
+                                        alt=""
                                         quality={100}
                                     />
                                     <Text
@@ -158,7 +158,7 @@ export const SoulBrazilSection = () => {
             >
                 <Heading
                     textTransform={"uppercase"}
-                    as={"h1"}
+                    as={"h2"}
                     fontStyle={"bold"}
                     className="fadeText"
                     fontSize={["15px", "2em"]}

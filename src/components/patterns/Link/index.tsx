@@ -28,6 +28,8 @@ export const Link = ({
       alignItems={align}
       href={href}
       target={target}
+      // New tabs must not get access to this page (and the visitor gets no referrer leak).
+      rel={target === "_blank" ? "noopener noreferrer" : undefined}
     >
       {children}
     </ChakraNextLink>

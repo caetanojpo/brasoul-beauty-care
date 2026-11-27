@@ -53,7 +53,7 @@ export const DailyGlowItems = () => {
   ];
   return (
     <ContainerItems
-      classButton="newButton newButton-btxdaily"
+      classButton="newButton"
       className="btx-dailyTxt"
       Products={Products}
     />

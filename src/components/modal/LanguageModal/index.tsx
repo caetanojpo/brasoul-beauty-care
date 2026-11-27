@@ -255,7 +255,7 @@ export default function LanguageModal() {
                                                         ? aut_esp
                                                             : aut_en // fallback for en and ar
                                             }
-                                            alt="Banner Autism"
+                                            alt="Brasoul Beauty Care apoia a inclusão social e a comunidade autista do Brasil"
                                             priority={true}
                                             quality={85}
                                             loading={"eager"}
@@ -274,7 +274,7 @@ export default function LanguageModal() {
                                                         ? cat_esp
                                                             : cat_en // fallback for en and ar
                                             }
-                                            alt="Banner Catadores"
+                                            alt="Brasoul Beauty Care apoia os catadores de recicláveis de Assis, que promovem a reciclagem e cuidam de animais de rua"
                                             priority={true}
                                             quality={85}
                                             loading={"eager"}
